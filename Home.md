@@ -63,3 +63,11 @@ You must press `Q` to stop the video.
 `-i pulse` here is our Proxy.
 
 `-vcodec` option is the video codec used. `libx264` is a MPEG4 codec supported by RTMP to make Streams on Twitch or a Nginx Stream Server for example.
+
+And finally, the path where I want the video to be saved, the video name, and the file extension.
+
+Let see the content of our video : 
+```
+ffprobe /home/pixhub/Videos/myvideo.mpg
+```
+Now you
