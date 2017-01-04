@@ -9,9 +9,8 @@ Make sure your repositories are updated :
 
 ```
 sudo apt-get update
+sudo apt-get upgrade
 ```
-
-```sudo apt-get upgrade```
 
 You can also update your distribution : 
 
