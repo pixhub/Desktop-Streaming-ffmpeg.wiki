@@ -18,3 +18,19 @@ You can also update your distribution :
 It's time to install ffmpeg to make videos of your desktop : 
 
 ```sudo apt-get install ffmpeg```
+
+## 2nd Step
+
+Before using the `desktop2ffmpeg.sh` script, it's important to understand how ffmpeg works.
+I invite you reading the ffmpeg manual using : 
+
+```man ffmpeg```
+
+To see all supported formats by ffmpeg : 
+
+```ffmpeg -formats```
+
+To see all supported codecs by ffmpeg : 
+
+```ffmpeg -codecs```
+
