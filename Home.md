@@ -1,7 +1,7 @@
 # Get started with Desktop2ffmpeg
 
 FFMPEG is a powerfull tool for encoding / decoding videos in a lot of formats, and a large video and audio codec choices.
-In this tutorial I'll show you how to make videos of your desktop to make video tutorials with sound and microphone for example, or video games videos for example.
+In this tutorial I'll show you how to make videos of your desktop to make video tutorials with sound and microphone for example, or video games videos.
 
 ## 1rst Step
 
@@ -33,4 +33,8 @@ To see all supported formats by ffmpeg :
 To see all supported codecs by ffmpeg : 
 
 ```ffmpeg -codecs```
+
+You can also show all filters supported by ffmpeg to modify a flow content like resolution, track's volume and else : 
+
+```ffmpeg -filters```
 
