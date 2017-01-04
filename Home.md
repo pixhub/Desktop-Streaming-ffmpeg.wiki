@@ -3,7 +3,7 @@
 FFMPEG is a powerfull tool for encoding / decoding videos in a lot of formats, and a large video and audio codec choices.
 In this tutorial I'll show you how to make videos of your desktop to make video tutorials with sound and microphone for example, or video games videos for example.
 
-### 1rst Step
+## 1rst Step
 
 Make sure your repositories are updated : 
 
