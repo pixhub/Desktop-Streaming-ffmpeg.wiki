@@ -70,4 +70,15 @@ Let see the content of our video :
 ```
 ffprobe /home/pixhub/Videos/myvideo.mpg
 ```
-Now you
+With `ffprobe` you can detail a video content. It shows you the Video and Sound Streams, subtitles and more. It's usefull if you want to encode videos. I told you, `ffmpeg` is a powerfull tool.
+
+##Finally
+
+Now you know how to make videos of your Xserver (or Desktop).
+In another tutorial I'll show you how to Stream your Desktop on Twitch.
+
+Thank you for attending this tutorial.
+
+Best regards.
+
+pixhub.
