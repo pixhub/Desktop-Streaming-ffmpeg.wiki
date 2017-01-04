@@ -1,11 +1,20 @@
 # Get started with Desktop2ffmpeg
 
+FFMPEG is a powerfull tool for encoding / decoding videos in a lot of formats, and a large video and audio codec choices.
+In this tutorial I'll show you how to make videos of your desktop to make video tutorials with sound and microphone for example, or video games videos for example.
+
+### 1rst Step
+
 Make sure your repositories are updated : 
 
-```sudo apt-get update
+```sudo apt-get update```
 
-sudo apt-get upgrade```
+```sudo apt-get upgrade```
 
 You can also update your distribution : 
 
 ```sudo apt-get dist-upgrade```
+
+It's time to install ffmpeg to make videos of your desktop : 
+
+```sudo apt-get install ffmpeg```
