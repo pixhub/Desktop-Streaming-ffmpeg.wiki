@@ -1,7 +1,7 @@
 # Get started with Desktop2ffmpeg
 
 FFMPEG is a powerfull tool for encoding / decoding videos in a lot of formats, and a large video and audio codec choices.
-In this tutorial I'll show you how to make videos of your desktop to make video tutorials with sound and microphone for example, or video games videos.
+In this tutorial I'll show you how to make your desktop videos to make video tutorials with sound and microphone for example, or video games videos.
 
 ## 1rst Step
 
@@ -23,7 +23,7 @@ It's time to install ffmpeg to make videos of your desktop :
 ## 2nd Step
 
 Before using the `desktop2ffmpeg.sh` script, it's important to understand how ffmpeg works.
-I invite you reading the ffmpeg manual using : 
+I invite you to read the ffmpeg manual using : 
 
 ```man ffmpeg```
 
@@ -48,7 +48,7 @@ ffmpeg -f x11grab -s 1920x180 -r 30 -i :0.0 -f alsa -i pulse -vcodec libx264 /ho
 ```
 You must press `Q` to stop the video.
 
-###Explaination
+###Explanation
 
 `-f` option force the input format, and `x11grab` is to capture your desktop for the video.
 
