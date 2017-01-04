@@ -39,3 +39,10 @@ You can also show all filters supported by ffmpeg to modify a flow content like 
 
 ```ffmpeg -filters```
 
+##Let start with ffmpeg to make a video of your desktop
+
+In my case, I use a 1920x1080 desktop resolution. You must adjust this parameter to your actual configuration. Let make a little video and I'll explain all the options I used to do it : 
+
+```
+ffmpeg -f x11grab -s 1920x180 -r 30 -i :0.0 -f alsa -i pulse -vcodec libx264 /home/pixhub/Videos/myvideo.mpg
+```
