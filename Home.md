@@ -46,3 +46,14 @@ In my case, I use a 1920x1080 desktop resolution. You must adjust this parameter
 ```
 ffmpeg -f x11grab -s 1920x180 -r 30 -i :0.0 -f alsa -i pulse -vcodec libx264 /home/pixhub/Videos/myvideo.mpg
 ```
+You must press `Q` to stop the video.
+
+###Explaination
+
+`-f` option force the input format, and `x11grab` is to capture your desktop for the video.
+`-s` is the size option, in our case, the screen resolution.
+`-r` option is the framerate. I chosen `30` frame per second.
+`-i` is an input option for the `x11grab`. `:0.0` says that i want to capture all my screen, and not only a little part. You can make with `:100.200` or something else to see.
+`-f alsa` is to force the sound format as `alsa`.
+`-i pulse` here is our Proxy.
+`-vcodec` option is the video codec used. `libx264` is a MPEG4 codec supported by RTMP to make Streams on Twitch or a Nginx Stream Server for example.
