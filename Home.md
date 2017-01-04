@@ -7,7 +7,9 @@ In this tutorial I'll show you how to make videos of your desktop to make video 
 
 Make sure your repositories are updated : 
 
-```sudo apt-get update```
+```
+sudo apt-get update
+```
 
 ```sudo apt-get upgrade```
 
