@@ -53,4 +53,10 @@ Don't forget to stop streaming pressing `Q` on your terminal.
 
 ##Finally
 
-You know how to stream your desktop on `Twitch.com`. 
+You know how to stream your Xserver (or desktop) on `Twitch.com`. In another Tutorial, I'll will show you how to configure `Nginx` to make a Streaming Server at house using `VLC` to watch the flow.
+
+Thank you for attending this tutorial.
+
+Best regards.
+
+pixhub.
