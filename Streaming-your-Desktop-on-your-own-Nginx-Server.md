@@ -62,8 +62,8 @@ sudo /usr/local/nginx/sbin/nginx -s stop
 ```
 #Set Live Stream
 
-We'll edit the `nginx.conf` file to set live streaming up in our Server. I use `vim` as text editor, but you can use `nano` instead : 
-But before editing this file, just make a backup of this ont in the same deirectory : 
+We'll edit the `nginx.conf` file to set live streaming up in our Server. I use `vim` as text editor, but you can use `nano` instead.
+But before editing this file, just make a backup of the original config in the same directory : 
 ```
 cp /usr/local/nginx/conf/nginx.conf /usr/local/nginx/conf/nginx.conf.back
 ```
