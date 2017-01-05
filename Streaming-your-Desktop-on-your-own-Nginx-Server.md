@@ -93,6 +93,13 @@ sudo /usr/local/nginx/sbin/nginx
 As we saw in the previous tutorial, you can take the same command line we used for Twitch, just modifying the last row like that : 
 
 ```
+ffmpeg -f x11grab -s 1920x1080 -r 30 -i :0.0 \
+-f alsa -i pulse -vcodec libx264 \
+-s 1280x720 -acodec libmp3lame -ac 2 \
+-ab 128k -ar 44100 -threads 0 \
+-f flv "rtmp://IP_nginx_server:1935/live"
+```
 
+The stream started. Let watch that with VLC for example.
 
 --- TO BE CONTINUED ---
