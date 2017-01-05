@@ -1,5 +1,17 @@
 #1rst Step
 
+I'm using a Raspberry Pi 3 as Nginx Server, with a Debian LITE distribution.
+
+NOTE : For this tutorial you'll need a Client and a Server.
+
+Connect your Client to your Server with 'SSH' using the following command : 
+```
+ssh name@IP_server
+```
+You can register your server into `/etc/hosts`. In my case I use : 
+```
+ssh pixhub@raspi
+```
 Make sure your repositoriers are updated, and make upgrade of your packages : 
 ```
 sudo apt-get update
@@ -11,9 +23,6 @@ sudo apt-get dist-upgrade
 ```
 #2nd step
 
-I'm using a Raspberry Pi 3 as Nginx Server, with a Debian LITE distribution.
-
-NOTE : For this tutorial you'll need a Client and a Server.
 
 ###Install Nginx
 
