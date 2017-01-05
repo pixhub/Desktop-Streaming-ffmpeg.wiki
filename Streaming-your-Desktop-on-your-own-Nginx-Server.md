@@ -17,5 +17,5 @@ NOTE : For this tutorial you'll need a Client and a Server.
 
 ###Install Nginx
 
-For this part I totally followed @arut instructions to download and compile latest RTMP module from his git.
+For this part I totally followed `@arut` instructions to download and compile latest RTMP module from his git.
 
