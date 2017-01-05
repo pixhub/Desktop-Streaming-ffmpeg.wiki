@@ -108,7 +108,7 @@ The stream started. Let watch that with VLC for example.
 
 It works!
 
-Don't forget pressing `Q` to stop streaming.
+Don't forget to press `Q` to stop streaming.
 
 #Finally
 
