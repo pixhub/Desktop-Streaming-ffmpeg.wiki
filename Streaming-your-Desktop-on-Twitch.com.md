@@ -6,7 +6,7 @@ To understand this part, make sure you read the previous tutorial about how to m
 
 ##Here we go
 
-Previously, i shown you how to make a desktop video, and all the input options I used to make it. Now, we need to put output options to adapt our desktop video into a supported format by `RTMP` (Real Time Media Protocol) to Stream on `Twitch.com`.
+Previously, i shown you how to make a desktop video, and all the input options I used to make it. Now, we need to put output options to encode our desktop video into a supported format by `RTMP` (Real Time Messaging Protocol) to stream on `Twitch.com`.
 
 `RTMP` uses `flv` (Flash Video) video format, `MPEG4` video codec, and `mp3` audio codec. Actually the configuration we need to make is something like : 
 ```
