@@ -60,5 +60,11 @@ To Start and stop Nginx :
 sudo /usr/local/nginx/sbin/nginx
 sudo /usr/local/nginx/sbin/nginx -s stop
 ```
+#Set Live Stream
+
+We'll edit the `nginx.conf` file to set live streaming up in our Server. I use `vim` as text editor, but you can use `nano` instead : 
+```
+sudo vim /usr/local/nginx/conf/nginx.conf
+```
 
 --- TO BE CONTINUED ---
