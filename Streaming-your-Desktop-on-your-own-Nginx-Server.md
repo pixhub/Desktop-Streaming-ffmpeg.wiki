@@ -43,7 +43,17 @@ sudo apt-get install git
 ```
 And re-launch the download of Nginx-RTMP-module.
 
-
-
+Now we'll Download the latest stable version of `nginx` from their official website, extract the content and change directory into : 
+```
+sudo wget http://nginx.org/download/nginx-1.10.2.tar.gz
+sudo tar xzf nginx-1.10.2.tar.gz
+cd nginx-1.10.2
+```
+Let start compile Nginx with the RTMP-module : 
+```
+sudo ./configure --with-http_ssl_module --add-module=../nginx-rtmp-module
+sudo make
+sudo make install
+```
 
 --- TO BE CONTINUED ---
