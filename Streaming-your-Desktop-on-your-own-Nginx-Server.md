@@ -1,0 +1,21 @@
+#1rst Step
+
+Make sure your repositoriers are updated, and make upgrade of your packages : 
+```
+sudo apt-get update
+sudo apt-get upgrade
+```
+You can also upgrade your distribution : 
+```
+sudo apt-get dist-upgrade
+```
+###2nd step
+
+I'm using a Raspberry Pi 3 as Nginx Server, with a Debian LITE distribution.
+
+NOTE : For this tutorial you'll need a Client and a Server.
+
+###Install Nginx
+
+For this part I totally followed @arut instructions to download and compile latest RTMP module from his git.
+
