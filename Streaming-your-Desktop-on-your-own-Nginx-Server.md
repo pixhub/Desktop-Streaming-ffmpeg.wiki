@@ -23,15 +23,8 @@ sudo apt-get dist-upgrade
 ```
 ###Install Nginx
 
-For this part I totally followed `@arut` instructions to download and compile latest RTMP module from his git.
+For this part I totally followed `arut` instructions to download and compile latest RTMP module from his git.
 
-Connect into your Server with `SSH` : 
-```
-ssh name@IP_server
-```
-If you ever registered your Server in `/etc/hosts` like me you can use (in my case) : 
-```
-ssh pixhub@raspi
-```
+
 
 --- TO BE CONTINUED ---
