@@ -29,3 +29,4 @@ Press `Q` to stop streaming.
 
 ###Explanation
 
+As we saw previously all input options, 
