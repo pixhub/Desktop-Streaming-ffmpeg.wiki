@@ -88,5 +88,11 @@ Stop and start Nginx :
 sudo /usr/local/nginx/sbin/nginx -s stop
 sudo /usr/local/nginx/sbin/nginx
 ```
+#Let Start Streaming with ffmpeg
+
+As we saw in the previous tutorial, you can take the same command line we used for Twitch, just modifying the last row like that : 
+
+```
+
 
 --- TO BE CONTINUED ---
