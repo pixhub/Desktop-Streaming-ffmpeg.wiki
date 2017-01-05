@@ -55,5 +55,10 @@ sudo ./configure --with-http_ssl_module --add-module=../nginx-rtmp-module
 sudo make
 sudo make install
 ```
+To Start and stop Nginx : 
+```
+sudo /usr/local/nginx/sbin/nginx
+sudo /usr/local/nginx/sbin/nginx -s stop
+```
 
 --- TO BE CONTINUED ---
