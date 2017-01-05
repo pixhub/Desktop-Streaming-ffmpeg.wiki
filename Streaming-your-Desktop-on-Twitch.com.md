@@ -12,9 +12,9 @@ Previously, i shown you how to make a desktop video, and all the input options I
 ```
 DESKTOP----INPUT---->PULSE>----OUTPUT---->TWITCH
 ```
-Just like previously we'll start with the input options, to finish with the start options, and the path where I want my streaming to be run.
+Just like previously we'll start with the input options, to finish with the output options, and the path where I want my streaming to be run.
 To stream on `Twitch.com`, you may need your `Twitch Stream Key`. You can find it easily in your account settings section.
-Let start stream on Twitch.com : 
+Let start streaming on Twitch.com : 
 ```
 ffmpeg -f x11grab -s 1920x1080 -r 30 -i :0.0 \
 -f alsa -i pulse -vcodec libx264 \
