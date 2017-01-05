@@ -12,7 +12,7 @@ You can register your server into `/etc/hosts`. In my case I use :
 ```
 ssh pixhub@raspi
 ```
-Make sure your repositoriers are updated, and make upgrade of your packages : 
+Make sure your repositories are updated, and make upgrade of your packages : 
 ```
 sudo apt-get update
 sudo apt-get upgrade
