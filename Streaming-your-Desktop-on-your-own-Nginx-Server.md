@@ -12,7 +12,7 @@ You can register your server into `/etc/hosts`. In my case I use :
 ```
 ssh pixhub@raspi
 ```
-Make sure your repositories are updated, and make upgrade of your packages : 
+You are now connected to your server by SSH. Make sure your repositories are updated, and make upgrade of your packages : 
 ```
 sudo apt-get update
 sudo apt-get upgrade
@@ -21,9 +21,6 @@ You can also upgrade your distribution :
 ```
 sudo apt-get dist-upgrade
 ```
-#2nd step
-
-
 ###Install Nginx
 
 For this part I totally followed `@arut` instructions to download and compile latest RTMP module from his git.
