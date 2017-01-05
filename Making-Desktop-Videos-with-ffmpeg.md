@@ -70,7 +70,9 @@ Let see the content of our video :
 ```
 ffprobe /home/pixhub/Videos/myvideo.mpg
 ```
-With `ffprobe` you can detail a video content. It shows you the Video and Sound Streams, subtitles and more. It's usefull if you want to encode videos. I told you, `ffmpeg` is a powerfull tool.
+With `ffprobe` you can detail a video content. It shows you the Video and Sound Streams, subtitles and more. 
+You can see that the video stream is in `h264` and the audio stream in `mp2`
+It's usefull if you want to encode videos. I told you, `ffmpeg` is a powerfull tool.
 
 ##Finally
 
