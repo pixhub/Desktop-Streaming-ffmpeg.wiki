@@ -23,7 +23,7 @@ Connect into your Server with `SSH` :
 ```
 ssh name@IP_server
 ```
-If you ever registered your Server in '/etc/hosts' like me you can use (in my case) : 
+If you ever registered your Server in `/etc/hosts` like me you can use (in my case) : 
 ```
 ssh pixhub@raspi
 ```
