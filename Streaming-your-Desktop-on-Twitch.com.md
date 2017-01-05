@@ -47,3 +47,10 @@ As we saw previously all input options, I'll only detail the output options in t
 The rest is the path to Twitch. Just put you 'Twitch Stream Key` at the end to stream under your Twitch account. 
 
 WARNING : never give your `Twitch Stream Key` it's personnal.
+
+Now, you just need to load Twitch.com page, looking for your account and watch what you're streaming. It works!
+Don't forget to stop streaming pressing `Q` on your terminal.
+
+##Finally
+
+You know how to stream your desktop on `Twitch.com`. 
