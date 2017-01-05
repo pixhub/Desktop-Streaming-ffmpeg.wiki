@@ -37,7 +37,7 @@ As we saw previously all input options, I'll only detail the output options in t
 
 `-ac 2` audio channels (Stereo).
 
-`-ab 128k` a bitstream filter
+`-ab 128k` an audio bitstream filter.
 
 `-ar 44100` Audio Sampling Frequency. By default this value is 44400. But `RTMP` doesn't support more than 44100.
 
