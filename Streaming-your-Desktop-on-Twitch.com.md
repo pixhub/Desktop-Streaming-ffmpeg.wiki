@@ -37,9 +37,9 @@ As we saw previously all input options, I'll only detail the output options in t
 
 `-ac 2` audio channels (Stereo).
 
-`-ab 128k`
+`-ab 128k` a bitstream filter
 
-`-ar 44100`
+`-ar 44100` Audio Sampling Frequency. By default this value is 44400. But `RTMP` doesn't support more than 44100.
 
 `-threads 0` processors used for encoding. By default `0` means that you allow ffmpeg to use all the power of your processor to encode if needed.
 
