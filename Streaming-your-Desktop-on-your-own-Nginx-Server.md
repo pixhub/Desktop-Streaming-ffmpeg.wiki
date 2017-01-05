@@ -23,7 +23,7 @@ sudo apt-get dist-upgrade
 ```
 #Install Nginx
 
-For this part I totally followed `arut` instructions to download and compile latest RTMP module from his git.
+For this part I totally followed `@arut` instructions to download and compile latest RTMP module from his git.
 
 You must download utilities to compile Nginx : 
 ```
@@ -33,7 +33,7 @@ Now we'll make a build directory in your  HOME and change directory into :
 ```
 sudo mkdir ~/build && cd ~/build
 ```
-Now we'll download the Nginx-RTMP-module from '@arut`'s repository : 
+Now we'll download the Nginx-RTMP-module from `@arut`'s repository : 
 ```
 sudo git clone git://github.com/arut/nginx-rtmp-module.git
 ```
