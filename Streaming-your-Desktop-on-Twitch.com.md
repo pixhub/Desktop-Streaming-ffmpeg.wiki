@@ -1,4 +1,4 @@
-# How to make a Stream of your Desktop on `Twitch.com`
+# How to make a Stream of your Desktop on Twitch.com
 
 ##1rst Step
 
@@ -25,3 +25,7 @@ ffmpeg -f x11grab -s 1920x1080 -r 30 -i :0.0 \
 -ab 128k -ar 44100 -threads 0 \
 -f flv "rtmp://live.twitch.tv/app/your_stream_key"
 ```
+Press `Q` to stop streaming.
+
+###Explanation
+
