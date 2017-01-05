@@ -2,7 +2,7 @@
 
 I'm using a Raspberry Pi 3 as Nginx Server, with a Debian LITE distribution.
 
-NOTE : For this tutorial you'll need a Client and a Server.
+NOTE : For this tutorial you'll need a Client and a Server (or run Virtual Machines instead).
 
 Connect your Client to your Server with `SSH` using the following command : 
 ```
