@@ -2,7 +2,7 @@
 
 ##1rst Step
 
-To understand this part, make sure you read the previous tutorial about how to make videos of your desktop with `ffmpeg`. If you don't, just take a moment to understand the input options of `fmmpeg` before continuing this tutorial.
+To understand this part, make sure you read the previous tutorial about how to make videos of your desktop with `ffmpeg`. If you don't, just take a moment to understand the input options of `ffmpeg` before continuing this tutorial.
 
 ###Here we go
 
@@ -11,3 +11,14 @@ Previously, i shown you how to make a desktop video, and all the input options I
 `RTMP` uses `flv` (Flash Video) video format, and `mp3` audio format. Actually the configuration we need to make is something like : 
 ```
 DESKTOP----INPUT---->PULSE>----OUTPUT---->TWITCH
+```
+Just like previously we'll start with the input options, to finish with the start options, and the path where I want my streaming to be run.
+To stream on `Twitch.com`, you may need your `Twitch Stream Key`. You can find it easily in your account settings section.
+Let start stream on Twitch.com : 
+```
+ffmpeg -f x11grab -s 1920x1080 -r 30 -i :0.0 \
+-f alsa -i pulse -vcodec libx264 \
+-s 1280x720 -acodec libmp3lame -ac 2 \
+-ab 128k -ar 44100 -threads 0 \
+-f flv "rtmp://live.twitch.tv/app/your_stream_key"
+```
