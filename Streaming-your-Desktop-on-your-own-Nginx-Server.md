@@ -102,4 +102,20 @@ ffmpeg -f x11grab -s 1920x1080 -r 30 -i :0.0 \
 
 The stream started. Let watch that with VLC for example.
 
---- TO BE CONTINUED ---
+- Launch VLC. 
+- In the tool bar : Media --> Open Network Stream.
+- put : rtmp://IP-nginx_server/live
+
+It works!
+
+Don't forget pressing `Q` to stop streaming.
+
+#Finally
+
+Now you know how to install and configure Nginx to stream on it and watch it by the server, in home made mode.
+
+Thank you for attending this tutorial.
+
+Best regards.
+
+pixhub.
