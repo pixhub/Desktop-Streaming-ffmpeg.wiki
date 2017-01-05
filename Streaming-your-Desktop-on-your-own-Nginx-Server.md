@@ -63,8 +63,30 @@ sudo /usr/local/nginx/sbin/nginx -s stop
 #Set Live Stream
 
 We'll edit the `nginx.conf` file to set live streaming up in our Server. I use `vim` as text editor, but you can use `nano` instead : 
+But before editing this file, just make a backup of this ont in the same deirectory : 
+```
+cp /usr/local/nginx/conf/nginx.conf /usr/local/nginx/conf/nginx.conf.back
+```
+Let edit file : 
 ```
 sudo vim /usr/local/nginx/conf/nginx.conf
+```
+Just add the following rows at the end of the `nginx.conf` file : 
+```
+rtmp {
+    server {
+        listen 1935;
+        ping 30s;
+        notify_method get;
+
+        application live {
+            live on;
+            record off;
+```
+Stop and start Nginx : 
+```
+sudo /usr/local/nginx/sbin/nginx -s stop
+sudo /usr/local/nginx/sbin/nginx
 ```
 
 --- TO BE CONTINUED ---
