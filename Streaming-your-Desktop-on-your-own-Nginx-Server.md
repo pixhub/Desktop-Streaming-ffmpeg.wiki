@@ -9,7 +9,7 @@ You can also upgrade your distribution :
 ```
 sudo apt-get dist-upgrade
 ```
-###2nd step
+#2nd step
 
 I'm using a Raspberry Pi 3 as Nginx Server, with a Debian LITE distribution.
 
@@ -18,4 +18,14 @@ NOTE : For this tutorial you'll need a Client and a Server.
 ###Install Nginx
 
 For this part I totally followed `@arut` instructions to download and compile latest RTMP module from his git.
+
+Connect into your Server with `SSH` : 
+```
+ssh name@IP_server
+```
+If you ever registered your Server in '/etc/hosts' like me you can use (in my case) : 
+```
+ssh pixhub@raspi
+```
+
 
