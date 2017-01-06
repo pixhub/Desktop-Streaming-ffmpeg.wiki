@@ -47,6 +47,10 @@ https://ffmpeg.org/ffmpeg-codecs.html
 
 https://ffmpeg.org/ffmpeg-filters.html
 
+Also about devices like `pulse` and his proxy role : 
+
+https://ffmpeg.org/ffmpeg-devices.html
+
 ##Let start with ffmpeg to make a video of your desktop
 
 In my case, I use a 1920x1080 desktop resolution. You must adjust this parameter to your actual configuration. Let make a little video and I'll explain all the options I used to do it : 
