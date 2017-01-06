@@ -39,6 +39,14 @@ You can also show all filters supported by ffmpeg to modify a flow content like 
 
 ```ffmpeg -filters```
 
+The official website can get you a lot of precious informations about formats, codecs and filters : 
+
+https://ffmpeg.org/ffmpeg-formats.html
+
+https://ffmpeg.org/ffmpeg-codecs.html
+
+https://ffmpeg.org/ffmpeg-filters.html
+
 ##Let start with ffmpeg to make a video of your desktop
 
 In my case, I use a 1920x1080 desktop resolution. You must adjust this parameter to your actual configuration. Let make a little video and I'll explain all the options I used to do it : 
