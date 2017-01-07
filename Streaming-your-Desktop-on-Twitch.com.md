@@ -31,19 +31,19 @@ Press `Q` to stop streaming.
 
 As we saw previously all input options, I'll only detail the output options in this section : 
 
-`-s 1280x720` is the output video size. It means that the video will be streamed to twitch in `720p`.
+- `-s 1280x720` is the output video size. It means that the video will be streamed to twitch in `720p`.
 
-`-acodec libmp3lame` is an output `mp3` codec. `RTMP` needs this codec to run.
+- `-acodec libmp3lame` is an output `mp3` codec. `RTMP` needs this codec to run.
 
-`-ac 2` audio channels (Stereo).
+- `-ac 2` audio channels (Stereo).
 
-`-ab 128k` an audio bitstream filter.
+- `-ab 128k` an audio bitstream filter.
 
-`-ar 44100` Audio Sampling Frequency. By default this value is 48000Hz. But `RTMP` doesn't support more than 44100.
+- `-ar 44100` Audio Sampling Frequency. By default this value is 48000Hz. But `RTMP` doesn't support more than 44100.
 
-`-threads 0` processors used for encoding. By default `0` means that you allow ffmpeg to use all the power of your processor to encode if needed.
+- `-threads 0` processors used for encoding. By default `0` means that you allow ffmpeg to use all the power of your processor to encode if needed.
 
-`-f flv` here I force the output format in `flv`, which is supported by `RTMP`.
+- `-f flv` here I force the output format in `flv`, which is supported by `RTMP`.
 The rest is the path to Twitch. Just put you 'Twitch Stream Key` at the end to stream under your Twitch account. 
 
 WARNING : never give your `Twitch Stream Key` it's personnal.
