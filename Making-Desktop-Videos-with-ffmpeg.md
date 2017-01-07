@@ -41,15 +41,15 @@ You can also show all filters supported by ffmpeg to modify a flow content like 
 
 The official website can get you a lot of precious informations about formats, codecs and filters : 
 
-https://ffmpeg.org/ffmpeg-formats.html
+- https://ffmpeg.org/ffmpeg-formats.html
 
-https://ffmpeg.org/ffmpeg-codecs.html
+- https://ffmpeg.org/ffmpeg-codecs.html
 
-https://ffmpeg.org/ffmpeg-filters.html
+- https://ffmpeg.org/ffmpeg-filters.html
 
 Also about devices like `pulse` and his proxy role : 
 
-https://ffmpeg.org/ffmpeg-devices.html
+- https://ffmpeg.org/ffmpeg-devices.html
 
 ##Let start with ffmpeg to make a video of your desktop
 
@@ -62,19 +62,19 @@ You must press `Q` to stop the video.
 
 ###Explanation
 
-`-f` option force the input format, and `x11grab` is to capture your desktop for the video.
+- `-f` option force the input format, and `x11grab` is to capture your desktop for the video.
 
-`-s` is the size option, in our case, the screen resolution.
+- `-s` is the size option, in our case, the screen resolution.
 
-`-r` option is the framerate. I chosen `30` frame per second.
+- `-r` option is the framerate. I chosen `30` frame per second.
 
-`-i` is an input option for the `x11grab`. `:0.0` says that i want to capture all my screen, and not only a little part. You can make with `:100.200` or something else to see.
+- `-i` is an input option for the `x11grab`. `:0.0` says that i want to capture all my screen, and not only a little part. You can make with `:100.200` or something else to see.
 
-`-f alsa` is to force the sound format as `alsa`.
+- `-f alsa` is to force the sound format as `alsa`.
 
-`-i pulse` here is our Proxy.
+- `-i pulse` here is our Proxy.
 
-`-vcodec` option is the video codec used. `libx264` is a MPEG4 codec supported by RTMP to make Streams on Twitch or a Nginx Stream Server for example.
+- `-vcodec` option is the video codec used. `libx264` is a MPEG4 codec supported by RTMP to make Streams on Twitch or a Nginx Stream Server for example.
 
 And finally, the path where I want the video to be saved, the video name, and the file extension.
 
