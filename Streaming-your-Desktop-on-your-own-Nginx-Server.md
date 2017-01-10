@@ -82,6 +82,9 @@ rtmp {
         application live {
             live on;
             record off;
+            }
+      }
+}
 ```
 Stop and start Nginx : 
 ```
