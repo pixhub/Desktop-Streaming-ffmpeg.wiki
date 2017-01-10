@@ -23,7 +23,7 @@ sudo apt-get dist-upgrade
 ```
 #Install Nginx
 
-For this part I totally followed `@arut` instructions to download and compile lastest RTMP module from his git.
+For this part I totally followed `@arut` instructions to download and compile latest RTMP module from his git.
 
 You must download utilities to compile Nginx : 
 ```
