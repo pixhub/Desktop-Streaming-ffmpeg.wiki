@@ -114,6 +114,8 @@ Don't forget to press `Q` to stop streaming.
 
 Now you know how to install and configure Nginx to stream on it and watch it by the server, in home made mode.
 
+In another tutorial, I'll show you how to configure Nginx to make HLS streaming (HTTP Live Stream) and how to save your videos while streaming to watch it by VOD service.
+
 Thank you for attending this tutorial.
 
 Best regards.
