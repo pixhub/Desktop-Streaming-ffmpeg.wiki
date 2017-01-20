@@ -6,14 +6,14 @@ Before continuing this wiki, make sure you followed previous instructions about 
 
 ##2nd Step
 
-How HLS works... in HLS, you make little video fragments, which are listed in a file usually called `index.m3u8`.
+How HLS works... With HLS, you make little video fragments, which are listed in a file usually called `index.m3u8`.
 
-In this file are order listed the HLS fragment to make sure your player read them by order. It's totally transparent, you can't imagine that you're reading little video files of 5 seconds placed end to end.
+In this file are order listed the HLS fragments to make sure your player read them by order. It's totally transparent, you can't imagine that you're reading little video files of 5 seconds placed one after another.
 
-These fragments are stored on your server, in a directory. And when you stop streaming, all these files are removed automatically. Also, HLS don't store all the files since beginning, the 1rst file is removed after a certain time laps, and the 1rst file become the 2nd and so on...
+These fragments are stored on your server, in a directory. And when you stop streaming, all these files are removed automatically. Also, HLS does not store all the files since beginning, the 1rst file is removed after a certain time laps, and the 1rst file becomes the 2nd and so on...
 
 The `index.m3u8` file is like a playlist in definitive.
-u can adjust this playlist to store 30 seconds of video, in fragments àf 5 seconds for example. You can adjust these parameters very easylly. I'll show you that in a little moment.
+You can adjust this playlist to store 30 seconds of video, in fragments of 5 seconds for example. You can adjust these parameters very easilly. I'll show you that in a little moment.
 
 ###Create HLS directory
 
@@ -29,22 +29,22 @@ Why I created a `live` sub-directory? Because this is the name of my Stream appl
 
 Make sure the new directories got 755 rights typing a `ls -l` command.
 
-If don't : 
+If not : 
 ```
 sudo chmod -R 755 HLS
 ```
-If you want to store your streamings and make a little VOD (Video On Demand) service you must open all rights to that directory : 
+If you want to store your streamings and make a little VOD (Video On Demand) service you must give all rights to that directory : 
 ```
 sudo chmod -R 777 video_recordings
 ```
 ##Let start HLS configuration
 
-Place this configuration in your `nginx.conf` file, and i will explain you some things about what I did. I use `vim` but you can use `nano` instead : 
+Place this configuration in your `nginx.conf` file, and i will explain you some things about what I did. I use `vim` but you can also use `nano` : 
 ```
 cd /usr/local/nginx/conf
 sudo vim nginx.conf
 ```
-Replace all by this configuration : 
+Replace all with this configuration : 
 ```
 #user  nobody;
 worker_processes  1;
