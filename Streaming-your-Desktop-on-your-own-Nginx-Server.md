@@ -86,6 +86,8 @@ rtmp {
       }
 }
 ```
+You can check all the available and configurable options for the RTMP module just right here : https://github.com/arut/nginx-rtmp-module/wiki/Directives
+
 Stop and start Nginx : 
 ```
 sudo /usr/local/nginx/sbin/nginx -s stop
