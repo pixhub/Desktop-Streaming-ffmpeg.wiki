@@ -23,6 +23,7 @@ We need to create a directory to store these fragments to read them, in `my case
 cd /
 sudo mkdir HLS
 sudo mkdir HLS/live
+sudo mkdir video_recordings
 ```
 Why I created a `live` sub-directory? Because this is the name of my Stream application in `nginx.conf`. Remember, previously we ran our stream in `rtmp://server_IP:1935/live`. You can got a lot of streaming applications to make more than one stream at the same time. You'll understand just after looking at `nginx.conf` file.
 
@@ -32,3 +33,9 @@ If don't :
 ```
 sudo chmod -R 755 HLS
 ```
+If you want to store your streamings and make a little VOD (Video On Demand) service you must open all rights to that directory : 
+```
+sudo chmod -R 777 video_recordings
+```
+##Let start HLS configuration
+
