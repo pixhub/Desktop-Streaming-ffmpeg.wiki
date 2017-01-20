@@ -24,4 +24,11 @@ cd /
 sudo mkdir HLS
 sudo mkdir HLS/live
 ```
-Why I created a `live` sub-directory ? Because this is the name of my Stream application in `nginx.conf`. Remember, previously we ran our stream in `rtmp://server_IP:1935/live`.
+Why I created a `live` sub-directory? Because this is the name of my Stream application in `nginx.conf`. Remember, previously we ran our stream in `rtmp://server_IP:1935/live`. You can got a lot of streaming applications to make more than one stream at the same time. You'll understand just after looking at `nginx.conf` file.
+
+Make sure the new directories got 755 rights typing a `ls -l` command.
+
+If don't : 
+```
+sudo chmod -R 755 HLS
+```
