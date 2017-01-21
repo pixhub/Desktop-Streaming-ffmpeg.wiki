@@ -139,7 +139,7 @@ http {
 ```
 Here, we are talking about the HTTP part, or Web part...
 
-`listen 80` means that your web pages are reachable by the native HTTP port, so 80 (You can modify that port but I advise you no to).
+`listen 80` means that your web pages are reachable by the native HTTP port, so 80 (You can modify that port but I advise you not to).
 
 The `Location /live` and `alias /HLS/live` means that when you want to reach your 'index.m3u8' file to pull the stream into your HTML code typing `http://IP-server/live/index.m3u8`, the alias make the path to `/HLS/live` through the alias configurated.
 ---TO BE CONTINUED---
