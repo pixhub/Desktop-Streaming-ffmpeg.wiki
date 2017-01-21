@@ -110,7 +110,7 @@ rtmp {
 	}
 }
 ```
-###HTTP par explanation
+###HTTP part explanation
 
 For now, we are interested on the HTTP part, and principally on locations : 
 ```
@@ -146,6 +146,37 @@ Here, we are talking about the HTTP part, or Web part...
 `Location /` means that when typing `http://IP-server` into your web browser, you reach your index web page (understand your root page...) which is `index1.html` in my case, through `/usr/local/nginx/html/`.
 
 ###RTMP part explanation
+
+```
+rtmp {
+    server {
+        listen 1935;
+        allow play all;
+        ping 30s;
+        notify_method get;
+        application live {
+            allow play all;
+            live on;
+            record off;
+            #record all;
+            #record_path /video_recordings;
+            #record_unique on;
+            hls on;
+            hls_nested on;
+            hls_path /HLS/live;
+            hls_fragment 5;
+            hls_playlist_length 30;
+            #deny play all;
+        }
+        application vod {
+            play /video_recordings;
+        }
+    }
+}
+```
+This part talk about the RTMP-module provided by `@arut` (Thank to him)
+
+`listen 1935` means that that the RTMP port to Stream is the native RTMP port (1935 so...). That's the port you'll use to pull your Streams into your server (Just like previous tutorial).
 
 
 
