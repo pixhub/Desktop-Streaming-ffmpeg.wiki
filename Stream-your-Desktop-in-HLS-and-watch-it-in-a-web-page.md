@@ -110,7 +110,7 @@ rtmp {
 	}
 }
 ```
-###Let explain that conf
+###HTTP par explanation
 
 For now, we are interested on the HTTP part, and principally on locations : 
 ```
@@ -144,5 +144,9 @@ Here, we are talking about the HTTP part, or Web part...
 `Location /live` and `alias /HLS/live` means that when you want to reach your `index.m3u8` file to pull the stream into your HTML code typing `http://IP-server/live/index.m3u8`, the alias provides the shortcut to `/HLS/live`.
 
 `Location /` means that when typing `http://IP-server` into your web browser, you reach your index web page (understand your root page...) which is `index1.html` in my case, through `/usr/local/nginx/html/`.
+
+###RTMP part explanation
+
+
 
 ---TO BE CONTINUED---
