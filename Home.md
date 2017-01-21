@@ -6,4 +6,4 @@ Page 2 : <a href=https://github.com/pixhub/Desktop-Streaming-ffmpeg/wiki/Streami
 
 Page 3 : <a href=https://github.com/pixhub/Desktop-Streaming-ffmpeg/wiki/Streaming-your-Desktop-on-your-own-Nginx-Server>Stream your desktop on your own Nginx Server</a href>
 
-Page 4 : <a href=https://github.com/pixhub/Desktop-Streaming-ffmpeg/wiki/Stream-your-Desktop-in-HLS-and-watch-it-in-a-web-page>Streaming your desktop on Nginx in HLS and wtch it in a Web page</href>
+Page 4 : <a href=https://github.com/pixhub/Desktop-Streaming-ffmpeg/wiki/Stream-your-Desktop-in-HLS-and-watch-it-in-a-web-page>Stream your desktop on Nginx in HLS and wtch it in a Web page</href>
