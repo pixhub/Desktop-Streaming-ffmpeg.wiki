@@ -178,6 +178,10 @@ This part talk about the RTMP-module provided by `@arut` (Thank to him)
 
 `listen 1935` means that that the RTMP port to Stream is the native RTMP port (1935 so...). That's the port you'll use to pull your Streams into your server (Just like previous tutorial).
 
+You can check https://github.com/arut/nginx-rtmp-module/wiki/Directives for more information about HLS and all available options. I think it's the best way to understand the rest of `nginx.conf`.
+
+
+
 
 
 ---TO BE CONTINUED---
