@@ -110,5 +110,36 @@ rtmp {
 	}
 }
 ```
+###Let explain that conf
 
+For now, we are interested on the HTTP part, and principally on locations : 
+```
+http {
+    include       mime.types;
+    default_type  application/octet-stream;
+
+    server {	
+        listen       80;
+	server_name localhost;
+
+	location /live {
+			types {
+				application/vnd.apple.mpegurl m3u8;
+			}
+			alias /HLS/live;
+			add_header Cache-Control no-cache;
+		}
+
+	location / {
+		root	html;
+		index	index1.html;
+	}
+}
+}
+```
+Here, we are talking about the HTTP part, or Web part...
+
+`listen 80` means that your web pages are reachable by the native HTTP port, so 80 (You can modify that port but I advise you no to).
+
+The `Location /live` and `alias /HLS/live` means that when you want to reach your 'index.m3u8' file to pull the stream into your HTML code typing `http://IP-server/live/index.m3u8`, the alias make the path to `/HLS/live` through the alias configurated.
 ---TO BE CONTINUED---
