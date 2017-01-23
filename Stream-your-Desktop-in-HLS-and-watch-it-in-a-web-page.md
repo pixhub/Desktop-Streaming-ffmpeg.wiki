@@ -213,7 +213,7 @@ Ok, the stream is on, let check what happens into our HLS directory : (by SSH in
 ```
 ls /HLS/live
 ```
-You can see different files created, and `index.m3u8`. HLS is working well. Repeat the command after somme seconds, more files a created.
+You can see different files created, and `index.m3u8`. HLS is working well. Repeat the command after somme seconds, more files are created.
 
 In our HTML code, these files will be reached using `http://server_IP/live/index.m3u8`.
 
