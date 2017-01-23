@@ -299,7 +299,13 @@ Choose Files
 ```
 To make that code, I used the official Flowplayer web site to inspire myself : http://demos.flowplayer.org/api/hlsjs.html
 
-I adapted it for me, and I had some help by friends who are better than me on HTML, to make that web page more pleasant.
+I adapted it for me, and I had some help from friends who are better than me with HTML. 
+
+Now, open your web browser (it doesn't works with FireFox for now), I use Google Chrome, type the server IP address in the URL bar, and press play button on the up right side of the web page.
+
+It works!
+
+
 
 
 ---TO BE CONTINUED---
