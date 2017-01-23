@@ -198,7 +198,7 @@ sudo /usr/local/nginx/sbin/nginx -s stop
 sudo /usr/local/nginx/sbin/nginx
 ```
 
-Actually you can stream into your server just like int he previous tutorial.
+Actually you can stream into your server just like in the previous tutorial.
 Let start streaming your desktop into your nginx server (change the screen resolution adapted to your conf) : 
 ```
 ffmpeg -f x11grab -s 1920x1080 -r 30 -i :0.0 \
