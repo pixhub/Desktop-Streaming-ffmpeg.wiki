@@ -184,6 +184,8 @@ This part talk about the RTMP-module provided by `@arut` (Thank to him)
 
 So in my case, there will be 5 fragments of 3 seconds created.
 
+Uncomment the 3 `#record` and each time you make a stream, it will be saved in `/video_recordings`
+
 I did not explain `application` or `live`, because I did it on previous tutorial.
 
 You can check https://github.com/arut/nginx-rtmp-module/wiki/Directives for more information about HLS and all available options. I think it's the best way to understand the rest of `nginx.conf`.
