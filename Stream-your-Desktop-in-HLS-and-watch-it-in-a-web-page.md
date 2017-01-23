@@ -132,7 +132,7 @@ http {
 
 	location / {
 		root	html;
-		index	index1.html;
+		index	index.html;
 	}
 }
 }
@@ -180,8 +180,117 @@ This part talk about the RTMP-module provided by `@arut` (Thank to him)
 
 You can check https://github.com/arut/nginx-rtmp-module/wiki/Directives for more information about HLS and all available options. I think it's the best way to understand the rest of `nginx.conf`.
 
+##Show our stream in a web page
 
+Actually you can stream into your server just like int he previous tutorial.
+Let start streaming your desktop into your nginx server (change the screen resolution adapted to your conf) : 
+```
+ffmpeg -f x11grab -s 1920x1080 -r 30 -i :0.0 \
+-f alsa -ac 2 -i pulse -vcodec libx264 \
+-s 1920x1080 -strict -2 -acodec aac \
+-ab 128k -ar 44100 -threads 0 \
+-f flv "rtmp://server_IP:1935/live"
+```
+Here, I just change the `libmp3lame' audio codec for `aac` because it wasn't supported by HLS. AAC is an "experimental" codec, so we need to add `-strict -2` to run it.
 
+Ok, the stream is on, let check what happens into our HLS directory : (by SSH into the server)
+```
+ls /HLS/live
+```
+You can see different files created, and `index.m3u8`. HLS is working well. Repeat the command after somme seconds, more files a created.
+
+In our HTML code, these files will be reached using `http://server_IP/live/index.m3u8`.
+
+Now, make a backup of your old index.html :  
+```
+cd /usr/local/nginx/html
+sudo cp index.html index.html.back
+```
+And copy all the following HTML code into `index.html` modifying into the JavaScript `http://server_IP/live/index.m3u8` with the IP of your nginx server : 
+```
+sudo vim /usr/local/nginx/html/index.html
+```
+```
+<DOCTYPE! html>
+<html>
+<head>
+<script src="//releases.flowplayer.org/7.0.0/flowplayer.min.js"></script>
+<script src="//releases.flowplayer.org/hlsjs/flowplayer.hlsjs.min.js"></script>
+</head>
+
+<script language=JavaScript>
+window.onload = function () {
+  flowplayer("#hlsjslive", {
+    splash: true,
+    embed: false,
+    ratio: 9/16,
+    clip: {
+      hlsjs: {
+        // slightly better behaviour for this problem stream
+        smoothSwitching: false
+      },
+      live: true,
+      sources: [
+        { type: "application/x-mpegurl",
+          src: "http://server_IP/live/index.m3u8" }
+      ]
+    }
+
+  });
+
+};
+</script>
+<style>
+body{ background-color:#EEE; }
+
+H1, H2{
+color:black;
+line-height:40px;
+padding:0px;
+margin:0px;
+}
+#hlsjslive{position:absolute; top:50px; left:0px; right:0px; max-height:400px;}
+
+.fp-player{width:100%; height:20px;}
+
+.fp-engine{width:100%;}
+
+.streaming{width:100%;}
+.info{margin-top:500px;}
+
+.fp-help, .fp-menu{
+
+    opacity:0;
+}
+
+.fp-ui{
+        dislpay:inline-block;
+        width:100%;
+        font-size:0px;
+        padding:10px;
+        margin:0px;
+        color:white;
+        z-index:99999;
+}
+
+.fp-ratio{
+    padding-top:0px !important;
+}
+
+.fp-play-rounded-fill{z-index:1; opacity:1;}
+svg{position:absolute; margin:auto; top:-50px; height:40px;
+    padding:5px; display:block; right:10px; opacity:0;}
+</style>
+<body>
+<div class="streaming">
+    <h2 id="live">STREAMING LIVE</h2>
+
+    <div id="hlsjslive"></div>
+</div>
+</body>
+</html>
+Choose Files
+```
 
 
 ---TO BE CONTINUED---
