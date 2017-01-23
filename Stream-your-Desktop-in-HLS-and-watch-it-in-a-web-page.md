@@ -182,6 +182,12 @@ You can check https://github.com/arut/nginx-rtmp-module/wiki/Directives for more
 
 ##Show our stream in a web page
 
+Now, stop and start your nginx server : 
+```
+sudo /usr/local/nginx/sbin/nginx -s stop
+sudo /usr/local/nginx/sbin/nginx
+```
+
 Actually you can stream into your server just like int he previous tutorial.
 Let start streaming your desktop into your nginx server (change the screen resolution adapted to your conf) : 
 ```
@@ -291,6 +297,9 @@ svg{position:absolute; margin:auto; top:-50px; height:40px;
 </html>
 Choose Files
 ```
+To make that code, I used the official Flowplayer web site to inspire myself : http://demos.flowplayer.org/api/hlsjs.html
+
+I adapted it for me, and I had some help by friends who are better than me on HTML, to make that web page more pleasant.
 
 
 ---TO BE CONTINUED---
