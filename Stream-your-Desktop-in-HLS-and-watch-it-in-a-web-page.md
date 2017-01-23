@@ -184,7 +184,7 @@ This part talk about the RTMP-module provided by `@arut` (Thank to him)
 
 So in my case, there will be 5 fragments of 3 seconds created.
 
-Uncomment the 3 `#record` and each time you make a stream, it will be saved in `/video_recordings`
+Uncomment the 3 `#record` and each time you make a stream, it will be saved in `/video_recordings`. You can watch your saved streams using VLC and typing `http://server_IP/vod/saved_file_name`
 
 I did not explain `application` or `live`, because I did it on previous tutorial.
 
