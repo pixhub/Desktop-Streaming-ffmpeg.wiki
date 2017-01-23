@@ -207,6 +207,11 @@ You can see different files created, and `index.m3u8`. HLS is working well. Repe
 
 In our HTML code, these files will be reached using `http://server_IP/live/index.m3u8`.
 
+You can make a test, using `VLC` to watch your stream with that URL : 
+```
+http://server_IP/live/index.m3u8
+```
+
 Now, make a backup of your old index.html :  
 ```
 cd /usr/local/nginx/html
@@ -305,7 +310,15 @@ Now, open your web browser (it doesn't works with FireFox for now), I use Google
 
 It works!
 
+##Finally
 
+Now, you know how to configure Nginx for HLS, and watch your stream in a web page. It's a usefull tool for teaching for example, or help someone who are distant.
 
+In a next tutorial, i'll show you how to make all this work, using a Docker Container, instead of using a Client and a Server. An all-in-one.
 
----TO BE CONTINUED---
+Thank you for attending this tutorial.
+
+Best regards.
+
+pixhub.
+
