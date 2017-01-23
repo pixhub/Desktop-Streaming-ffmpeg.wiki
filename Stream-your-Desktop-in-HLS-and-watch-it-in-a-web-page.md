@@ -205,7 +205,7 @@ ffmpeg -f x11grab -s 1920x1080 -r 30 -i :0.0 \
 -ab 128k -ar 44100 -threads 0 \
 -f flv "rtmp://server_IP:1935/live"
 ```
-Here, I just change the `libmp3lame' audio codec for `aac` because it wasn't supported by HLS. AAC is an "experimental" codec, so we need to add `-strict -2` to run it.
+Here, I just changed the `libmp3lame' audio codec for `aac` because it wasn't supported by HLS. AAC is an "experimental" codec, so we need to add `-strict -2` to run it.
 
 Ok, the stream is on, let check what happens into our HLS directory : (by SSH into the server)
 ```
