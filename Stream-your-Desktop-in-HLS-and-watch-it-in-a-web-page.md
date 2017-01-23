@@ -100,8 +100,8 @@ rtmp {
 			hls on;
 			hls_nested on;
 			hls_path /HLS/live;
-			hls_fragment 5;
-			hls_playlist_length 30;
+			hls_fragment 3;
+			hls_playlist_length 5;
 			#deny play all;
 		}
 		application vod {
