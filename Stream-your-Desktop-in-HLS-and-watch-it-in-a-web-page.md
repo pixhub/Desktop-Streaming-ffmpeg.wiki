@@ -164,8 +164,8 @@ rtmp {
             hls on;
             hls_nested on;
             hls_path /HLS/live;
-            hls_fragment 5;
-            hls_playlist_length 30;
+            hls_fragment 3;
+            hls_playlist_length 5;
             #deny play all;
         }
         application vod {
@@ -177,6 +177,12 @@ rtmp {
 This part talk about the RTMP-module provided by `@arut` (Thank to him)
 
 `listen 1935` means that that the RTMP port to Stream is the native RTMP port (1935 so...). That's the port you'll use to pull your Streams into your server (Just like previous tutorial).
+
+`hls_fragment` is the lenght of a fragment, in seconds.
+
+`hls_playlist_lenght` is the max fragment number which will be created
+
+So in my case, there will be 5 fragments of 3 seconds created.
 
 You can check https://github.com/arut/nginx-rtmp-module/wiki/Directives for more information about HLS and all available options. I think it's the best way to understand the rest of `nginx.conf`.
 
