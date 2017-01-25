@@ -39,6 +39,12 @@ sudo chmod -R 777 video_recordings
 ```
 ##Let start HLS configuration
 
+Make a backup of your original or working `nginx.conf`
+```
+cd /usr/local/nginx/conf
+sudo cp nginx.conf nginx.conf.back
+```
+
 Place this configuration in your `nginx.conf` file, and i will explain you some things about what I did. I use `vim` but you can also use `nano` : 
 ```
 cd /usr/local/nginx/conf
