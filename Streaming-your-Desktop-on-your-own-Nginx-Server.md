@@ -109,7 +109,7 @@ The stream started. Let watch that with VLC for example.
 
 - Launch VLC. 
 - In the tool bar : Media --> Open Network Stream.
-- put : rtmp://IP-nginx_server/live
+- put : `rtmp://IP-nginx_server/live`
 
 It works!
 
