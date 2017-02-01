@@ -116,7 +116,7 @@ sudo systemctl disable docker
 ```
 ###Manage Docker as non-root user
 
-If you want tu manage Docker without typing `sudo` each time, just add a Docker group and add it to your user : 
+If you want to manage Docker without typing `sudo` each time, just add a Docker group and add it to your user : 
 ```
 sudo groupadd docker
 sudo usermod -aG docker $USER
