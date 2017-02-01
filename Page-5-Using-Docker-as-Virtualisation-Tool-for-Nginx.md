@@ -245,6 +245,8 @@ docker rename determined_bell docker-nginx
 ```
 Here, `determined_bell` is the actual container's name. We renamed it `docker-nginx`.
 
+Docker naturally works on NAT (Netword Address Translation). Your host can interract with the container naturally, without doing something. At the end of the nginx configuration, and after making the image commit, I will show you how to redirect Docker ports to your host ports when running Docker image. This way you will be able to interract with your container from outside.
+
 To got the container IP from container : 
 ```
 hostname -i
@@ -253,6 +255,8 @@ From your host :
 ```
 docker inspect --format "{{.NetworkSettings.IPAddress}}" docker-nginx
 ```
+Here, `docker-nginx` is the name of our container we previously renamed.
+
 You can build your Nginx server like previous tutorial, following all the instructions from <a href=https://github.com/pixhub/Desktop-Streaming-ffmpeg/wiki/Streaming-your-Desktop-on-your-own-Nginx-Server>1-here</href> to build Nginx, and <a href=https://github.com/pixhub/Desktop-Streaming-ffmpeg/wiki/Stream-your-Desktop-in-HLS-and-watch-it-in-a-web-page>2-here</href> to Stream on with HLS dans Web page.
 
 Be carefull, if you type `exit` on the container's terminal, nothing will be saved. To save a container, you must commit it
