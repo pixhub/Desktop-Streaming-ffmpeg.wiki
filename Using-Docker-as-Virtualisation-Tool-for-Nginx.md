@@ -33,3 +33,27 @@ I hope this little schema makes you understanding better what is Docker.
 The only negative point with Docker, is that you can't run Windows + Linux for example. If your host machine works with Ubuntu:16.04 (in my case), all your services will run on. But separated by Containers. You can remove it very easily, without charging your computer with web services and make your own tests only in one computer. It's a powerfull tool for DevOps.
 
 You can take a look to the official Docker's Website for more informations about it : https://www.docker.com/what-docker
+
+###1rst Step
+
+Make sure your repositories are updated : 
+```
+sudo apt-get update
+sudo apt-get upgrade
+```
+Also your distribution : 
+```
+sudo apt-get dist-upgrade
+```
+###Let install Docker
+
+There are some maners to install Docker in your computer. By `apt-get` or other depending your Linux distribution. In my case I prefered to follow official Docker's install guide from their official Website to install it. There are a lot of tutorials for a lot of differents distribution.
+
+Take a look here : https://docs.docker.com/engine/getstarted/linux_install_help/
+
+In my case, I work on Ubuntu:16.04 Desktop
+
+You can see all installation guide on the left corner of their web site : 
+```
+Get Docker --> Docker fo Linux -->
+```
