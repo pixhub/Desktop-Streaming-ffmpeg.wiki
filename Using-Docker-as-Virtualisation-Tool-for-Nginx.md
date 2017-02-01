@@ -149,6 +149,8 @@ sudo usermod -aG docker $USER
 
 As we saw previously, Docker runs containers based on your host's Kernel. But to run, a Container needs a base image of your distribution. In my case, i'm working on Ubuntu:16.04. Let check some Docker commands and watch what i'm talking about.
 
+##Download a base image
+
 1rst, we will check all ubuntu images available on official DockerHub : 
 ```
 docker search ubuntu
@@ -171,6 +173,76 @@ You will download all docker ubuntu images version. But here, we don't need.
 You can also download latest ubuntu version : 
 ```
 docker pull ubuntu:latest
+```
+###Check other distribution
+
+You can check all available images distribution, for example : 
+```
+docker search debian
+docker search fedora
+```
+And so much more...
+
+##Run our first container
+
+Now, we pulled an ubuntu image base, let watch it : 
+```
+docker images
+```
+You must have something like : 
+```
+REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+ubuntu              16.04               f49eec89601e        11 days ago         129 MB
+```
+Ok, well. But where are stored our images : 
+```
+docker info
+```
+```
+Containers: 37
+ Running: 0
+ Paused: 0
+ Stopped: 37
+Images: 2
+Server Version: 1.13.0
+Storage Driver: aufs
+ Root Dir: /var/lib/docker/aufs
+ Backing Filesystem: extfs
+ Dirs: 88
+ Dirperm1 Supported: true
+Logging Driver: json-file
+Cgroup Driver: cgroupfs
+Plugins: 
+ Volume: local
+ Network: bridge host macvlan null overlay
+Swarm: inactive
+Runtimes: runc
+Default Runtime: runc
+Init Binary: docker-init
+containerd version: 03e5862ec0d8d3b3f750e19fca3ee367e13c090e
+runc version: 2f7393a47307a16f8cee44a37b262e8b81021e3e
+init version: 949e6fa
+Security Options:
+ apparmor
+ seccomp
+  Profile: default
+Kernel Version: 4.4.0-53-generic
+Operating System: Ubuntu 16.04.1 LTS
+OSType: linux
+Architecture: x86_64
+CPUs: 8
+Total Memory: 15.62 GiB
+Name: MSI-Linux
+ID: GCE7:HKXG:SZ7I:RTLT:MVBR:DWSN:SFUK:BKAK:QL35:PI2Y:NAU3:63OQ
+Docker Root Dir: /var/lib/docker
+Debug Mode (client): false
+Debug Mode (server): false
+Registry: https://index.docker.io/v1/
+WARNING: No swap limit support
+Experimental: false
+Insecure Registries:
+ 127.0.0.0/8
+Live Restore Enabled: false 
 ```
 
 
