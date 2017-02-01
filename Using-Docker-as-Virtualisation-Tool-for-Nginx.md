@@ -4,7 +4,7 @@ Docker is a Virtualisation Tool which interact directly with your Host's Kernel.
 
 Docker works differently, it makes `Containers` to contain each services you need, which interact with your actual operating system, already installed in your computer.
 
-Take a look to that usual hyperviser schema : 
+###Take a look to that usual hyperviser schema : 
 ```
 ---------------HARDWARE---------------
 ----------------KERNEL----------------
@@ -17,7 +17,7 @@ Take a look to that usual hyperviser schema :
 ```
 In this case, each POS eats a lot of Random Acces Memory.
 
-Now take a look to Docker : 
+###Now take a look to Docker : 
 ```
 ---------------HARDWARE---------------
 ----------------KERNEL----------------
