@@ -253,7 +253,7 @@ Or
 ```
 docker inspect --format "{{.NetworkSettings.IPAddress}}" docker-nginx
 ```
-You can build your Nginx server like previous tutorial, following all the instructions from <a href=https://github.com/pixhub/Desktop-Streaming-ffmpeg/wiki/Streaming-your-Desktop-on-your-own-Nginx-Server>1) here</href> to build Nginx, and <a href=
+You can build your Nginx server like previous tutorial, following all the instructions from <a href=https://github.com/pixhub/Desktop-Streaming-ffmpeg/wiki/Streaming-your-Desktop-on-your-own-Nginx-Server>1) here</href> to build Nginx, and <a href=https://github.com/pixhub/Desktop-Streaming-ffmpeg/wiki/Stream-your-Desktop-in-HLS-and-watch-it-in-a-web-page>2) here</href> to Stream on with HLS dans Web page.
 
 Be carefull, if you type `exit` on the container's terminal, nothing will be saved. To save a container, you must commit it
 
