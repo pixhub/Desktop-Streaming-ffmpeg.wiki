@@ -267,6 +267,24 @@ You can build your Nginx server like previous tutorial, following all the instru
 
 ###Be carefull, if you type `exit` on the container's terminal, nothing will be saved. To save a container, you must commit your container to save all the image changes you made.
 
-To commit your Container : 
+Okay, Nginx is installed and configured? Let's make a commit to save your work and use it.
 
+##Commit a Docker image
+
+Why we need to commit. In fact, when you run your ubuntu base image, Docker runs it on read only. Every changes you made, are not really saved on it. But Docker mounts a superior layer on which you can write. That's the reason why we need to commit this layer. The ubuntu base image won't be properly modified, but the image we will create with our modifications is based on another image, the ubuntu base image.
+
+Commit your work : 
+```
+docker commit nginx-docker nginx-docker
+```
+Here we commit the image name, with the same name. Now, just type `exit` on the container's terminal. On your host's terminal take a look on all the processes typing : 
+```
+docker ps -a
+```
+You can see that the container is down.
+
+Now, let see our images : 
+```
+docker images
+```
 -----TO BE CONTINUED-----
