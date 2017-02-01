@@ -57,3 +57,21 @@ You can see all installation guide on the left corner of their web site :
 ```
 Get Docker --> Docker fo Linux -->
 ```
+###Let install it
+
+You can follow all these instructions from official website, or just follow mine (they are the same).
+
+Install curl : 
+```
+sudo apt-get install curl linux-image-extra-$(uname -r) linux-image-extra-virtual
+```
+This is an extra package which allows Docker using the `aufs` storage drivers
+
+Setup repository allowing `apt` using HTTPS : 
+```
+sudo apt-get install apt-transport-https ca-certificates
+```
+Add official Docker's GPG key : 
+```
+curl -fsSL https://yum.dockerproject.org/gpg | sudo apt-key add -
+```
