@@ -219,5 +219,12 @@ If you want to got image detail :
 ```
 docker inspect ubuntu:16.04
 ```
+To remove an image : 
+```
+docker rmi ubuntu:16.04
+```
+You can type image ID or image NAME, as you wish.
+
+##
 
 -----TO BE CONTINUED-----
