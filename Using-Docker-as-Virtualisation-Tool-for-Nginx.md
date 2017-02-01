@@ -126,7 +126,7 @@ If you want to manage Docker without typing `sudo` each time, just add a Docker 
 sudo groupadd docker
 sudo usermod -aG docker $USER
 ```
-#Let make an Nginx container
+#Let make a Nginx container
 
 As we saw previously, Docker runs containers based on your host's Kernel. But to run, a Container needs a base image of your distribution. In my case, i'm working on Ubuntu:16.04. Let check some Docker commands and watch what i'm talking about.
 
