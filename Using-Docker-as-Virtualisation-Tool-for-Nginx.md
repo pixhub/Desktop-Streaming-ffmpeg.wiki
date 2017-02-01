@@ -245,11 +245,11 @@ docker rename determined_bell docker-nginx
 ```
 Here, `determined_bell` is the actual container's name. We renamed it `docker-nginx`.
 
-To got the container IP : 
+To got the container IP from container : 
 ```
 hostname -i
 ```
-Or
+From your host : 
 ```
 docker inspect --format "{{.NetworkSettings.IPAddress}}" docker-nginx
 ```
