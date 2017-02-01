@@ -93,7 +93,7 @@ And now, install Docker :
 ```
 sudo apt-get -y install docker-engine
 ```
-Docker has been installed from official sources, and is ready to be used!
+Docker has been installed from official sources, and is ready to use!
 
 To upgrade Docker, just make : 
 ```
@@ -101,6 +101,11 @@ sudo apt-get update
 sudo apt-get upgrade
 ```
 Sometimes, and it will be upgraded automatically.
+
+If you want to check your version, just type : 
+```
+sudo docker version
+```
 
 ##Post-instalation Steps
 
