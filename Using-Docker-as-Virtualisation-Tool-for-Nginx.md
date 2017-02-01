@@ -75,3 +75,11 @@ Add official Docker's GPG key :
 ```
 curl -fsSL https://yum.dockerproject.org/gpg | sudo apt-key add -
 ```
+Verify the Key ID (You can check on their Website to make sure it's the good key ID) : 
+```
+apt-key fingerprint 58118E89F3A912897C070ADBF76221572C52609D
+```
+Now, add the stable version repository of Docker : 
+```
+sudo add-apt-repository "deb https://apt.dockerproject.org/repo/ubuntu-$(lsb_release -cs)main"
+```
