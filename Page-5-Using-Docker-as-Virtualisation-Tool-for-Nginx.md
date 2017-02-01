@@ -55,7 +55,7 @@ In my case, I work on Ubuntu:16.04 Desktop
 
 You can see all installation guide on the left corner of their web site : 
 ```
-Get Docker --> Docker fo Linux -->
+Get Docker --> Docker for Linux -->
 ```
 ##Pre-requisite
 
