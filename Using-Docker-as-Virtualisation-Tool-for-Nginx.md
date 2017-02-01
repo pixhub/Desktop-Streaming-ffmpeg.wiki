@@ -183,9 +183,9 @@ docker search fedora
 ```
 And so much more...
 
-##Run our first container
+##Some Docker commands
 
-Now, we pulled an ubuntu image base, let watch it : 
+Previously, we pulled an ubuntu image base, let watch it : 
 ```
 docker images
 ```
@@ -225,6 +225,20 @@ docker rmi ubuntu:16.04
 ```
 You can type image ID or image NAME, as you wish.
 
-##
+##Run our 1rst container
+
+Ok, we have a base image, we can now run our first container, with a terminal to interact inside : 
+```
+docker run -t -i ubuntu:16.04
+```
+`-t` means that we want a terminal inside our container, and `-i` allows us to connect on it by standard input (STDIN).
+
+Here we are! You are using a terminal inside your container.
+
+To got the container IP : 
+```
+hostname -i
+```
+You can build your Nginx server like previous tutorial, following all the instructions from <a href=>here</href>
 
 -----TO BE CONTINUED-----
