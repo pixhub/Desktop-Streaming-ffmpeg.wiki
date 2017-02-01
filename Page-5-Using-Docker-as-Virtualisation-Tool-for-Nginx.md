@@ -265,7 +265,7 @@ You can build your Nginx server like previous tutorial, following all the instru
 
 - <a href=https://github.com/pixhub/Desktop-Streaming-ffmpeg/wiki/Stream-your-Desktop-in-HLS-and-watch-it-in-a-web-page>Configure Nginx with HLS, and watch your stream in a web page.</href>
 
-Be carefull, if you type `exit` on the container's terminal, nothing will be saved. To save a container, you must commit it
+###Be carefull, if you type `exit` on the container's terminal, nothing will be saved. To save a container, you must commit your container to save all the image changes you made.
 
 To commit your Container : 
 
