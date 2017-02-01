@@ -83,3 +83,23 @@ Now, add the stable version repository of Docker :
 ```
 sudo add-apt-repository "deb https://apt.dockerproject.org/repo/ubuntu-$(lsb_release -cs)main"
 ```
+##Install Docker
+
+Actually, you got the offical Docker's repository, make an update : 
+```
+sudo apt-get update
+```
+And now, install Docker : 
+```
+sudo apt-get -y install docker-engine
+```
+Docker has been installed from official sources, and is ready to be used!
+
+To upgrade Docker, just make : 
+```
+sudo apt-get update
+sudo apt-get upgrade
+```
+Sometimes, and it will be upgraded automatically.
+
+##
