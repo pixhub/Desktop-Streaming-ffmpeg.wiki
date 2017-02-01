@@ -126,7 +126,7 @@ Server:
  Experimental: false
 ```
 
-##Post-instalation Steps
+##Post-installation Steps
 
 ###Running Docker on boot
 
@@ -151,11 +151,11 @@ As we saw previously, Docker runs containers based on your host's Kernel. But to
 
 ##Download a base image
 
-F1rst, we will check all ubuntu images available on official DockerHub : 
+First, we will check all ubuntu images available on official DockerHub : 
 ```
 docker search ubuntu
 ```
-We are intersted by official ubuntu images : 
+We are interested by official ubuntu images : 
 ```
 NAME                              DESCRIPTION                                     STARS     OFFICIAL   AUTOMATED
 ubuntu                            Ubuntu is a Debian-based Linux operating s...   5464      [OK]       
@@ -194,7 +194,7 @@ You must have something like :
 REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
 ubuntu              16.04               f49eec89601e        11 days ago         129 MB
 ```
-Ok, well. But where are stored our images : 
+Okay, well. But where are stored our images : 
 ```
 docker info
 ```
@@ -239,13 +239,13 @@ Now open a terminal on your host. We will see the docker processes running :
 ```
 docker ps
 ```
-It shows you wich container are running. You can see `NAME` column. This name is generated automatically by Docker, you can rename this process (still on your host terminal) typing : 
+It shows you which container are running. You can see `NAME` column. This name is generated automatically by Docker, you can rename this process (still on your host terminal) typing : 
 ```
 docker rename determined_bell docker-nginx
 ```
 Here, `determined_bell` is the actual container's name. We renamed it `docker-nginx`.
 
-Docker naturally works on NAT (Netword Address Translation). Your host can interract with the container naturally, without doing something. At the end of the nginx configuration, and after making the image commit, I will show you how to redirect Docker ports to your host ports when running Docker image. This way you will be able to interract with your container from outside.
+Docker naturally works on NAT (Netword Address Translation). Your host can interact with the container naturally, without doing something. At the end of the nginx configuration, and after making the image commit, I will show you how to redirect Docker ports to your host ports when running Docker image. This way you will be able to interact with your container from outside.
 
 To got the container IP from container : 
 ```
@@ -302,7 +302,7 @@ If you make another little change and commit it, you will see 129MB + 531MB + 53
 
 ##Redirect Docker ports to host ports
 
-To make others interract with your container, for example in local to let them viewing your Desktop Streaming in our case, you need to redirect your docker ports to your host. Like that, everyone could watch your strea by your web page, just typing your IP address and press play.
+To make others interact with your container, for example in local to let them viewing your Desktop Streaming in our case, you need to redirect your docker ports to your host. Like that, everyone could watch your strea by your web page, just typing your IP address and press play.
 
 Nothing difficult in fact. You must add some parameters when running your image. In our case we need the ports : 1935 and 80. 
 ```
