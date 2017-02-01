@@ -8,7 +8,7 @@ Docker works differently, it makes `Containers` to contain each services you nee
 ```
 ---------------HARDWARE---------------
 ----------------KERNEL----------------
---------------HYPERVISER--------------
+--------------HYPERVISOR--------------
 |----OS-----||----OS-----||----OS----|
 |           ||           ||          |
 |   NGINX   ||  APACHE   ||  OTHER   |
