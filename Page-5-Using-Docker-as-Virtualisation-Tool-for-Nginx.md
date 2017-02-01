@@ -291,4 +291,24 @@ docker images
 CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS                     PORTS               NAMES
 5dfd3406f06a        docker-nginx        "/bin/bash"              5 hours ago         Exited (0) 5 hours ago                         determined_brattain
 ```
------TO BE CONTINUED-----
+##Redirect Docker ports to host ports
+
+To make others interract with your container, for example in local to let them viewing your Desktop Streaming in our case, you need to redirect your docker ports to your host. Like that, everyone could watch your strea by your web page, just typing your IP address and press play.
+
+Nothing difficult in fact. You must add some parameters when running your image. In our case we need the ports : 1935 and 80. 
+```
+docker run -t -i -p 80:80 -p 1935:1935 docker-nginx
+```
+Understand : 
+```
+-p container_port:host_port
+```
+##Finally
+
+You know how to use the powerfull tool which is Docker. We built our own Nginx server image. Enjoy!
+
+Thank you for attending all these tutorials. It was a great moment and a great job doing this for you. I want to send a very big THANK YOU to `@Amine7536`, my Linux teacher for pushing me to make all this FFmpeg2nginx Project alone. I spent a lot of hours reading and teaching myself for a great result. So THANK YOU.
+
+Best regards.
+
+pixhub.
