@@ -34,7 +34,7 @@ The only negative point with Docker, is that you can't run Windows + Linux for e
 
 You can take a look to the official Docker's Website for more informations about it : https://www.docker.com/what-docker
 
-###1rst Step
+#1rst Step
 
 Make sure your repositories are updated : 
 ```
@@ -45,7 +45,7 @@ Also your distribution :
 ```
 sudo apt-get dist-upgrade
 ```
-###Let install Docker
+#Let install Docker
 
 There are some maners to install Docker in your computer. By `apt-get` or other depending your Linux distribution. In my case I prefered to follow official Docker's install guide from their official Website to install it. There are a lot of tutorials for a lot of differents distribution.
 
