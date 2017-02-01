@@ -212,38 +212,12 @@ Storage Driver: aufs
  Dirperm1 Supported: true
 Logging Driver: json-file
 Cgroup Driver: cgroupfs
-Plugins: 
- Volume: local
- Network: bridge host macvlan null overlay
-Swarm: inactive
-Runtimes: runc
-Default Runtime: runc
-Init Binary: docker-init
-containerd version: 03e5862ec0d8d3b3f750e19fca3ee367e13c090e
-runc version: 2f7393a47307a16f8cee44a37b262e8b81021e3e
-init version: 949e6fa
-Security Options:
- apparmor
- seccomp
-  Profile: default
-Kernel Version: 4.4.0-53-generic
-Operating System: Ubuntu 16.04.1 LTS
-OSType: linux
-Architecture: x86_64
-CPUs: 8
-Total Memory: 15.62 GiB
-Name: MSI-Linux
-ID: GCE7:HKXG:SZ7I:RTLT:MVBR:DWSN:SFUK:BKAK:QL35:PI2Y:NAU3:63OQ
-Docker Root Dir: /var/lib/docker
-Debug Mode (client): false
-Debug Mode (server): false
-Registry: https://index.docker.io/v1/
-WARNING: No swap limit support
-Experimental: false
-Insecure Registries:
- 127.0.0.0/8
-Live Restore Enabled: false 
 ```
+Here, we can see that our images are stored in `/var/lib/docker/aufs`
 
+If you want to got image detail : 
+```
+docker inspect ubuntu:16.04
+```
 
 -----TO BE CONTINUED-----
