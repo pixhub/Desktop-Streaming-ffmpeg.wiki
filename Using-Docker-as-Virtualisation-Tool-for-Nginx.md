@@ -24,7 +24,7 @@ Now take a look to Docker :
 ----------------DOCKER----------------
 |-----------||-----------||----------|
 |           ||           ||          |
-|    WEB    ||  STREAM   ||  OTHER   |      <-- CONTAINERS
+|   NGINX   ||  APACHE   ||  OTHER   |      <-- CONTAINERS
 |           ||           ||          |
 |-----------||-----------||----------|
 ```
