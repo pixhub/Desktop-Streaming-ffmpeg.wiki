@@ -158,5 +158,20 @@ We are intersted by official ubuntu images :
 NAME                              DESCRIPTION                                     STARS     OFFICIAL   AUTOMATED
 ubuntu                            Ubuntu is a Debian-based Linux operating s...   5464      [OK]       
 ```
+Now, we will download our Ubuntu base image, which must be the same of our host's distribution : 
+```
+docker pull ubuntu:16.04
+```
+If you just type : 
+```
+docker pull ubuntu
+```
+You will download all docker ubuntu images version. But here, we don't need.
+
+You can also download latest ubuntu version : 
+```
+docker pull ubuntu:latest
+```
+
 
 -----TO BE CONTINUED-----
