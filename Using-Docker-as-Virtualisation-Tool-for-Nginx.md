@@ -29,3 +29,7 @@ In this case, each POS eats a lot of Random Acces Memory.
 |-----------||-----------||----------|
 ```
 I hope this little schema makes you understanding better what is Docker.
+
+The only negative point with Docker, is that you can't run Windows + Linux for example. If your host machine works with Ubuntu:16.04 (in my case), all your services will run on. But separated by Containers. You can remove it very easily, without charging your computer with web services and make your own tests only in one computer. It's a powerfull tool for DevOps.
+
+You can take a look to the official Docker's Website for more informations about it : https://www.docker.com/what-docker
