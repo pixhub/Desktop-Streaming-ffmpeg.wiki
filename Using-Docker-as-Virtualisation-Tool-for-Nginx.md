@@ -49,7 +49,7 @@ sudo apt-get dist-upgrade
 
 There are some maners to install Docker in your computer. By `apt-get` or other depending your Linux distribution. In my case I prefered to follow official Docker's install guide from their official Website to install it. There are a lot of tutorials for a lot of differents distribution.
 
-Take a look here : https://docs.docker.com/engine/getstarted/linux_install_help/
+Take a look here : https://docs.docker.com/engine/installation/linux/ubuntu/
 
 In my case, I work on Ubuntu:16.04 Desktop
 
