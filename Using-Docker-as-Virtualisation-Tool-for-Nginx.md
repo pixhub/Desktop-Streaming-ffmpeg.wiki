@@ -1,6 +1,6 @@
 #Get started with Docker
 
-Docker is a Virtualisation Tool which interact directly with your Host's Kernel. With a usual Hypervisor like `VMware` or `Oracle VirtualBox` You must install an Operating System for each services you want. For example, I want to make a Web server and a stream server both using Nginx (or Apache2 and Nginx, as you want) and both separated. Usually you must install a Debian Server for your Web service, and another Debian Server for your Stream service. So if you cumulate operating system, your RAM is widely amputated, for each OS you need to Install.
+Docker is a Virtualisation Tool which interacts directly with your Host's Kernel. With a usual Hypervisor like `VMware` or `Oracle VirtualBox` You must install an Operating System for each services you want. For example, I want to make a Web server and a stream server both using Nginx (or Apache2 and Nginx, as you want) and both separated. Usually you must install a Debian Server for your Web service, and another Debian Server for your Stream service. So if you cumulate operating system, your RAM is widely amputated, for each OS you need to Install.
 
 Docker works differently, it makes `Containers` to contain each services you need, which interact with your actual operating system, already installed in your computer.
 
@@ -47,7 +47,7 @@ sudo apt-get dist-upgrade
 ```
 #Let install Docker
 
-There are some maners to install Docker in your computer. By `apt-get` or other depending your Linux distribution. In my case I prefered to follow official Docker's install guide from their official Website to install it. There are a lot of tutorials for a lot of differents distribution.
+There are different manners to install Docker in your computer. By `apt-get` or other depending your Linux distribution. In my case I preffered following official Docker's install guide from their official Website to install it. There are a lot of tutorials for a lot of differents distribution.
 
 Take a look here : https://docs.docker.com/engine/installation/linux/ubuntu/
 
@@ -151,7 +151,7 @@ As we saw previously, Docker runs containers based on your host's Kernel. But to
 
 ##Download a base image
 
-1rst, we will check all ubuntu images available on official DockerHub : 
+F1rst, we will check all ubuntu images available on official DockerHub : 
 ```
 docker search ubuntu
 ```
@@ -215,7 +215,7 @@ Cgroup Driver: cgroupfs
 ```
 Here, we can see that our images are stored in `/var/lib/docker/aufs`
 
-If you want to got image detail : 
+If you want to get image details : 
 ```
 docker inspect ubuntu:16.04
 ```
