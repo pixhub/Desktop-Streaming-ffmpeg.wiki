@@ -235,6 +235,16 @@ docker run -t -i ubuntu:16.04
 
 Here we are! You are using a terminal inside your container.
 
+Now open a terminal on your host. We will see the docker processes running : 
+```
+docker ps
+```
+It shows you wich container are running. You can see `NAME` column. This name is generated automatically by Docker, you can rename this process (still on your host terminal) typing : 
+```
+docker rename determined_bell docker-nginx
+```
+Here, `determined_bell` is the actual container's name. We renamed it `docker-nginx`.
+
 To got the container IP : 
 ```
 hostname -i
