@@ -287,4 +287,8 @@ Now, let see our images :
 ```
 docker images
 ```
+```
+CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS                     PORTS               NAMES
+5dfd3406f06a        docker-nginx        "/bin/bash"              5 hours ago         Exited (0) 5 hours ago                         determined_brattain
+```
 -----TO BE CONTINUED-----
