@@ -102,4 +102,22 @@ sudo apt-get upgrade
 ```
 Sometimes, and it will be upgraded automatically.
 
-##
+##Post-instalation Steps
+
+###Running Docker on boot
+
+For olders Ubuntu versions like 14.04, use `systemd` and `upstart` : 
+```
+sudo systemctl enable docker
+```
+To disable running Docker on boot : 
+```
+sudo systemctl disable docker
+```
+###Manage Docker as non-root user
+
+If you want tu manage Docker without typing `sudo` each time, just add a Docker group and add it to your user : 
+```
+sudo groupadd docker
+sudo usermod -aG docker $USER
+```
