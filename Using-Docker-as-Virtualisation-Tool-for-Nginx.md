@@ -15,7 +15,7 @@ Docker works differently, it makes `Containers` to contain each services you nee
 |           ||           ||          |
 |-----------||-----------||----------|
 ```
-In this case, each POS eats a lot of Random Acces Memory.
+In this case, each OS eats a lot of Random Acces Memory.
 
 ###Now take a look to Docker : 
 ```
