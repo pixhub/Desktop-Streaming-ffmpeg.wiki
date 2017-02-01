@@ -239,6 +239,10 @@ To got the container IP :
 ```
 hostname -i
 ```
-You can build your Nginx server like previous tutorial, following all the instructions from <a href=>here</href>
+You can build your Nginx server like previous tutorial, following all the instructions from <a href=https://github.com/pixhub/Desktop-Streaming-ffmpeg/wiki/Stream-your-Desktop-in-HLS-and-watch-it-in-a-web-page>here</href>
+
+Be carefull, if you type `exit` on the container's terminal, nothing will be saved. To save a container, you must commit it
+
+To commit your Container : 
 
 -----TO BE CONTINUED-----
