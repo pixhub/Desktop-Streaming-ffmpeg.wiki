@@ -281,16 +281,25 @@ Here we commit the image name, with the same name. Now, just type `exit` on the 
 ```
 docker ps -a
 ```
-You can see that the container is down.
-
+You can see that the container is down : 
+```
+CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS                     PORTS               NAMES
+5dfd3406f06a        docker-nginx        "/bin/bash"              5 hours ago         Exited (0) 5 hours ago                         determined_brattain
+```
 Now, let see our images : 
 ```
 docker images
 ```
 ```
-CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS                     PORTS               NAMES
-5dfd3406f06a        docker-nginx        "/bin/bash"              5 hours ago         Exited (0) 5 hours ago                         determined_brattain
+REPOSITORY          TAG                 IMAGE ID            CREATED             SIZE
+docker-nginx        latest              c53ca384f59c        9 days ago          531 MB
+ubuntu              16.04               f49eec89601e        11 days ago         129 MB
 ```
+What? 129MB + 531MB used? And each time I commit?
+
+Absolutely not! Each time you commit your image, you will see the size, but understand that your last image is based on previous. So here, ubuntu size = 129MB and all your work = 402MB.
+If you make another little change and commit it, you will see 129MB + 531MB + 531MB. But in fact, only 531MB are really used on your storage.
+
 ##Redirect Docker ports to host ports
 
 To make others interract with your container, for example in local to let them viewing your Desktop Streaming in our case, you need to redirect your docker ports to your host. Like that, everyone could watch your strea by your web page, just typing your IP address and press play.
