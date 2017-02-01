@@ -153,6 +153,10 @@ As we saw previously, Docker runs containers based on your host's Kernel. But to
 ```
 docker search ubuntu
 ```
-
+We are intersted by official ubuntu images : 
+```
+NAME                              DESCRIPTION                                     STARS     OFFICIAL   AUTOMATED
+ubuntu                            Ubuntu is a Debian-based Linux operating s...   5464      [OK]       
+```
 
 -----TO BE CONTINUED-----
