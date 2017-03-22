@@ -21,7 +21,7 @@ You can also upgrade your distribution :
 ```
 sudo apt-get dist-upgrade
 ```
-#Install Nginx
+# Install Nginx
 
 For this part I totally followed `@arut` instructions to download and compile latest RTMP module from his git.
 
@@ -60,7 +60,7 @@ To Start and stop Nginx :
 sudo /usr/local/nginx/sbin/nginx
 sudo /usr/local/nginx/sbin/nginx -s stop
 ```
-#Set Live Stream
+# Set Live Stream
 
 We'll edit the `nginx.conf` file to set live streaming up in our Server. I use `vim` as text editor, but you can use `nano` instead.
 But before editing this file, just make a backup of the original config in the same directory : 
@@ -93,7 +93,7 @@ Stop and start Nginx :
 sudo /usr/local/nginx/sbin/nginx -s stop
 sudo /usr/local/nginx/sbin/nginx
 ```
-#Let Start Streaming with ffmpeg
+# Let Start Streaming with ffmpeg
 
 As we saw in the previous tutorial, you can take the same command line we used for Twitch, just modifying the last row like that : 
 
@@ -115,7 +115,7 @@ It works!
 
 Don't forget to press `Q` to stop streaming.
 
-#Finally
+# Finally
 
 Now you know how to install and configure Nginx to stream on it and watch it by the server, in home made mode.
 
