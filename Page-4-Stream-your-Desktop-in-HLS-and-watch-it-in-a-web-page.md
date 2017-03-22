@@ -1,10 +1,10 @@
-#How to stream your desktop on Nginx in HLS (HTTP Live Stream) and watch it in a web page
+# How to stream your desktop on Nginx in HLS (HTTP Live Stream) and watch it in a web page
 
-##1st Step
+## 1st Step
 
 Before continuing this wiki, make sure you followed previous instructions about how to stream your desktop on your own Nginx Server. If not, just take a look <a href=https://github.com/pixhub/Desktop-Streaming-ffmpeg/wiki/Streaming-your-Desktop-on-your-own-Nginx-Server>here</href>.
 
-##2nd Step
+## 2nd Step
 
 How HLS works... With HLS, you make little video fragments, which are listed in a file usually called `index.m3u8`.
 
@@ -15,7 +15,7 @@ These fragments are stored on your server, in a directory. And when you stop str
 The `index.m3u8` file is like a playlist in definitive.
 You can adjust this playlist to store 30 seconds of video, in fragments of 5 seconds for example. You can adjust these parameters very easilly. I'll show you that in a little moment.
 
-###Create HLS directory
+### Create HLS directory
 
 We need to create a directory to store these fragments to read them, in `my case, I created a directory in my root : 
 
@@ -37,7 +37,7 @@ If you want to store your streamings and make a little VOD (Video On Demand) ser
 ```
 sudo chmod -R 777 video_recordings
 ```
-##Let start HLS configuration
+## Let start HLS configuration
 
 Make a backup of your original or working `nginx.conf`
 ```
@@ -52,7 +52,7 @@ sudo vim nginx.conf
 ```
 Replace all with this configuration : 
 ```
-#user  nobody;
+# user  nobody;
 worker_processes  1;
 
 error_log  logs/error.log debug;
@@ -116,7 +116,7 @@ rtmp {
 	}
 }
 ```
-###HTTP part explanation
+### HTTP part explanation
 
 For now, we are interested on the HTTP part, and principally on locations : 
 ```
@@ -151,7 +151,7 @@ Here, we are talking about the HTTP part, or Web part...
 
 `Location /` means that when typing `http://IP-server` into your web browser, you reach your index web page (understand your root page...) which is `index1.html` in my case, through `/usr/local/nginx/html/`.
 
-###RTMP part explanation
+### RTMP part explanation
 
 ```
 rtmp {
@@ -196,7 +196,7 @@ I did not explain `application` or `live`, because I did it on previous tutorial
 
 You can check https://github.com/arut/nginx-rtmp-module/wiki/Directives for more information about HLS and all available options. I think it's the best way to understand the rest of `nginx.conf`.
 
-##Show our stream in a web page
+## Show our stream in a web page
 
 Now, stop and start your nginx server : 
 ```
@@ -326,7 +326,7 @@ Now, open your web browser (it doesn't works with FireFox for now), I use Google
 
 It works!
 
-##Finally
+## Finally
 
 Now, you know how to configure Nginx for HLS, and watch your stream in a web page. It's a usefull tool for teaching for example, or help someone who are distant.
 
