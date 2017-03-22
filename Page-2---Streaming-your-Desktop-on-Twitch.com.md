@@ -1,10 +1,10 @@
 # How to make a Stream of your Desktop on Twitch.com
 
-##1rst Step
+## 1rst Step
 
 To understand this part, make sure you read the previous tutorial about how to make videos of your desktop with `ffmpeg`. If you don't, just take a moment to understand the input options of `ffmpeg` before continuing this tutorial.
 
-##Here we go
+## Here we go
 
 Previously, i shown you how to make a desktop video, and all the input options I used to make it. Now, we need to put output options to encode our desktop video into a supported format by `RTMP` (Real Time Messaging Protocol) to stream on `Twitch.com`.
 
@@ -13,7 +13,7 @@ Previously, i shown you how to make a desktop video, and all the input options I
 DESKTOP----INPUT---->PULSE>----OUTPUT---->TWITCH
 ```
 
-##Let start streaming on Twitch.com
+## Let start streaming on Twitch.com
 
 Just like previously we'll start with the input options, to finish with the output options, and the path where I want my streaming to be run.
 To stream on `Twitch.com`, you may need your `Twitch Stream Key`. You can find it easily in your account settings section.
@@ -27,7 +27,7 @@ ffmpeg -f x11grab -s 1920x1080 -r 30 -i :0.0 \
 ```
 Press `Q` to stop streaming.
 
-###Explanation
+### Explanation
 
 As we saw previously all input options, I'll only detail the output options in this section : 
 
@@ -51,7 +51,7 @@ WARNING : never give your `Twitch Stream Key` it's personnal.
 Now, you just need to load Twitch.com page, looking for your account and watch what you're streaming. It works!
 Don't forget to stop streaming pressing `Q` on your terminal.
 
-##Finally
+## Finally
 
 You know how to stream your Xserver (or desktop) on `Twitch.com`. In another Tutorial, I'll will show you how to configure `Nginx` to make a Streaming Server at house using `VLC` to watch the flow.
 
