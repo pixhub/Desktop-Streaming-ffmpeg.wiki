@@ -1,10 +1,10 @@
-#Get started with Docker
+# Get started with Docker
 
 Docker is a Virtualisation Tool which interacts directly with your Host's Kernel. With a usual Hypervisor like `VMware` or `Oracle VirtualBox` You must install an Operating System for each services you want. For example, I want to make a Web server and a stream server both using Nginx (or Apache2 and Nginx, as you want) and both separated. Usually you must install a Debian Server for your Web service, and another Debian Server for your Stream service. So if you cumulate operating system, your RAM is widely amputated, for each OS you need to Install.
 
 Docker works differently, it makes `Containers` to contain each services you need, which interact with your actual operating system, already installed in your computer.
 
-###Take a look to that usual hyperviser schema : 
+### Take a look to that usual hyperviser schema : 
 ```
 ---------------HARDWARE---------------
 ----------------KERNEL----------------
@@ -17,7 +17,7 @@ Docker works differently, it makes `Containers` to contain each services you nee
 ```
 In this case, each OS eats a lot of Random Acces Memory.
 
-###Now take a look to Docker : 
+### Now take a look to Docker : 
 ```
 ---------------HARDWARE---------------
 ----------------KERNEL----------------
@@ -34,7 +34,7 @@ The only negative point with Docker, is that you can't run Windows + Linux for e
 
 You can take a look to the official Docker's Website for more informations about it : https://www.docker.com/what-docker
 
-#1rst Step
+# 1rst Step
 
 Make sure your repositories are updated : 
 ```
@@ -45,7 +45,7 @@ Also your distribution :
 ```
 sudo apt-get dist-upgrade
 ```
-#Let install Docker
+# Let install Docker
 
 There are different manners to install Docker in your computer. By `apt-get` or other depending your Linux distribution. In my case I preffered following official Docker's install guide from their official Website to install it. There are a lot of tutorials for a lot of differents distribution.
 
@@ -57,7 +57,7 @@ You can see all installation guide on the left corner of their web site :
 ```
 Get Docker --> Docker for Linux -->
 ```
-##Pre-requisite
+## Pre-requisite
 
 You can follow all these instructions from official website, or just follow mine (they are the same).
 
@@ -83,7 +83,7 @@ Now, add the stable version repository of Docker :
 ```
 sudo add-apt-repository "deb https://apt.dockerproject.org/repo/ubuntu-$(lsb_release -cs)main"
 ```
-##Install Docker
+## Install Docker
 
 Actually, you got the offical Docker's repository, make an update : 
 ```
@@ -126,9 +126,9 @@ Server:
  Experimental: false
 ```
 
-##Post-installation Steps
+## Post-installation Steps
 
-###Running Docker on boot
+### Running Docker on boot
 
 For olders Ubuntu versions like 14.04, use `systemd` and `upstart` : 
 ```
@@ -138,18 +138,18 @@ To disable running Docker on boot :
 ```
 sudo systemctl disable docker
 ```
-###Manage Docker as non-root user
+### Manage Docker as non-root user
 
 If you want to manage Docker without typing `sudo` each time, just add a Docker group and add it to your user : 
 ```
 sudo groupadd docker
 sudo usermod -aG docker $USER
 ```
-#Let make a Nginx container
+# Let make a Nginx container
 
 As we saw previously, Docker runs containers based on your host's Kernel. But to run, a Container needs a base image of your distribution. In my case, i'm working on Ubuntu:16.04. Let check some Docker commands and watch what i'm talking about.
 
-##Download a base image
+## Download a base image
 
 First, we will check all ubuntu images available on official DockerHub : 
 ```
@@ -174,7 +174,7 @@ You can also download latest ubuntu version :
 ```
 docker pull ubuntu:latest
 ```
-###Check other distribution
+### Check other distribution
 
 You can check all available images distribution, for example : 
 ```
@@ -183,7 +183,7 @@ docker search fedora
 ```
 And so much more...
 
-##Some Docker commands
+## Some Docker commands
 
 Previously, we pulled an ubuntu image base, let watch it : 
 ```
@@ -225,7 +225,7 @@ docker rmi ubuntu:16.04
 ```
 You can type image ID or image NAME, as you wish.
 
-##Run our 1rst container
+## Run our 1rst container
 
 Ok, we have a base image, we can now run our first container, with a terminal to interact inside : 
 ```
@@ -257,7 +257,7 @@ docker inspect --format "{{.NetworkSettings.IPAddress}}" docker-nginx
 ```
 Here, `docker-nginx` is the name of our container we previously renamed.
 
-##Install and Configure Nginx on your Container
+## Install and Configure Nginx on your Container
 
 You can build your Nginx server like previous tutorial, following all the instructions from : 
 
@@ -265,11 +265,11 @@ You can build your Nginx server like previous tutorial, following all the instru
 
 - <a href=https://github.com/pixhub/Desktop-Streaming-ffmpeg/wiki/Stream-your-Desktop-in-HLS-and-watch-it-in-a-web-page>Configure Nginx with HLS, and watch your stream in a web page.</href>
 
-###Be carefull, if you type `exit` on the container's terminal, nothing will be saved. To save a container, you must commit your container to save all the image changes you made.
+### Be carefull, if you type `exit` on the container's terminal, nothing will be saved. To save a container, you must commit your container to save all the image changes you made.
 
 Okay, Nginx is installed and configured? Let's make a commit to save your work and use it.
 
-##Commit a Docker image
+## Commit a Docker image
 
 Why we need to commit. In fact, when you run your ubuntu base image, Docker runs it on read only. Every changes you made, are not really saved on it. But Docker mounts a superior layer on which you can write. That's the reason why we need to commit this layer. The ubuntu base image won't be properly modified, but the image we will create with our modifications is based on another image, the ubuntu base image.
 
@@ -300,7 +300,7 @@ What? 129MB + 531MB used? And each time I commit?
 Absolutely not! Each time you commit your image, you will see the size, but understand that your last image is based on previous. So here, ubuntu size = 129MB and all your work = 402MB.
 If you make another little change and commit it, you will see 129MB + 531MB + 531MB. But in fact, only 531MB are really used on your storage.
 
-##Redirect Docker ports to host ports
+## Redirect Docker ports to host ports
 
 To make others interact with your container, for example in local to let them viewing your Desktop Streaming in our case, you need to redirect your docker ports to your host. Like that, everyone could watch your strea by your web page, just typing your IP address and press play.
 
@@ -312,7 +312,7 @@ Understand :
 ```
 -p container_port:host_port
 ```
-##Finally
+## Finally
 
 You know how to use the powerfull tool which is Docker. We built our own Nginx server image. Enjoy!
 
