@@ -51,7 +51,7 @@ Also about devices like `pulse` and his proxy role :
 
 - https://ffmpeg.org/ffmpeg-devices.html
 
-##Let start with ffmpeg to make a video of your desktop
+## Let start with ffmpeg to make a video of your desktop
 
 In my case, I use a 1920x1080 desktop resolution. You must adjust this parameter to your actual configuration. Let make a little video and I'll explain all the options I used to do it : 
 
@@ -60,7 +60,7 @@ ffmpeg -f x11grab -s 1920x1080 -r 30 -i :0.0 -f alsa -i pulse -vcodec libx264 /h
 ```
 You must press `Q` to stop the video.
 
-###Explanation
+### Explanation
 
 - `-f` option force the input format, and `x11grab` is to capture your desktop for the video.
 
@@ -86,7 +86,7 @@ With `ffprobe` you can detail a video content. It shows you the Video and Sound 
 You can see that the video stream is in `h264` and the audio stream in `mp2`
 It's usefull if you want to encode videos. I told you, `ffmpeg` is a powerfull tool.
 
-##Finally
+## Finally
 
 Now you know how to make videos of your Xserver (or Desktop).
 In another tutorial I'll show you how to Stream your Desktop on Twitch.
