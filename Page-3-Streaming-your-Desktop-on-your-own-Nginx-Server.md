@@ -1,4 +1,4 @@
-#1rst Step
+# 1rst Step
 
 I'm using a Raspberry Pi 3 as Nginx Server, with a Debian LITE distribution.
 
