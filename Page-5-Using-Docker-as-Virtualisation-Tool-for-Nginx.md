@@ -310,7 +310,7 @@ docker run -t -i -p 80:80 -p 1935:1935 docker-nginx
 ```
 Understand : 
 ```
--p container_port:host_port
+-p host_port:container_port
 ```
 ## Finally
 
